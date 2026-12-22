@@ -1,0 +1,19 @@
+# Test recipe — every number here is a project hypothesis (see docs/01, section 3).
+recipe_id: PADDLE-V1
+revision: 2                       # rev 2: status timeout, registered master parts
+part_number: "DEMO-PADDLE-001"    # fictitious
+expected_sw_version: "PDL-1.0.0"
+limits:
+  r_on_usl_ohm: 150.0             # H-04: one-sided upper limit at 0.98 N
+  r_off_min_ohm: 100000.0         # H-05
+  guard_band_ohm: 3.6             # = U_MP (k=2), docs/03 section 4 -> AL = 146.4 ohm (EOL-04)
+sequence:
+  identify_timeout_s: 3.0
+  step_timeout_s: 5.0             # EOL-03
+  stable_ms: 50                   # pressed state must be stable before measuring
+  status_timeout_s: 0.2           # PADDLE_STATUS older than this = module silent (10 periods)
+masters:
+  required: true                  # EOL-08: no production test without today's master check
+  serials:                        # registered master parts, close to the limit (docs/04 §5)
+    - "MASTER-OK-01"              # good master: about 140 ohm at 0.98 N (below AL 146.4)
+    - "MASTER-NOK-01"             # bad master: about 156 ohm at 0.98 N (above USL 150)

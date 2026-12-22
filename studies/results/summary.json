@@ -1,0 +1,247 @@
+{
+  "seed": 2026,
+  "quick": false,
+  "usl_ohm": 150.0,
+  "uncertainty": {
+    "33.0": {
+      "gum_U": 0.7267652615972298,
+      "mc_U95": 0.6810708526212285,
+      "terms": {
+        "R_PU tolerance": 27.5,
+        "R_PU temperature": 0.3,
+        "ADC gain": 1.2,
+        "ADC offset": 68.5,
+        "ADC INL": 0.7,
+        "ADC noise (avg)": 1.6,
+        "Quantisation (avg)": 0.3
+      }
+    },
+    "100.0": {
+      "gum_U": 1.3878311945099393,
+      "mc_U95": 1.29415447595649,
+      "terms": {
+        "R_PU tolerance": 69.2,
+        "R_PU temperature": 0.7,
+        "ADC gain": 3.4,
+        "ADC offset": 24.2,
+        "ADC INL": 1.9,
+        "ADC noise (avg)": 0.6,
+        "Quantisation (avg)": 0.1
+      }
+    },
+    "150.0": {
+      "gum_U": 1.9616028515029154,
+      "mc_U95": 1.7943498412902321,
+      "terms": {
+        "R_PU tolerance": 78.0,
+        "R_PU temperature": 0.8,
+        "ADC gain": 4.1,
+        "ADC offset": 14.4,
+        "ADC INL": 2.3,
+        "ADC noise (avg)": 0.3,
+        "Quantisation (avg)": 0.1
+      }
+    }
+  },
+  "guard_band": {
+    "uc_ms_ohm": 0.9808014257514577,
+    "u_force_ohm": 1.510204081632653,
+    "uc_mp_ohm": 1.8007464577046979,
+    "U_mp_ohm": 3.6014929154093958
+  },
+  "q_ms_pct": 1.307735234335277,
+  "q_mp_pct": 2.4009952769395975,
+  "type1": {
+    "33.0": {
+      "cg": 93.44556581698009,
+      "cgk": 91.50747692737556,
+      "bias": 0.31110447124913776,
+      "s": 0.05350708678668458
+    },
+    "100.0": {
+      "cg": 86.34568775002232,
+      "cgk": 86.34377256895927,
+      "bias": -0.00033270585589662005,
+      "s": 0.05790677137780638
+    },
+    "150.0": {
+      "cg": 82.29575574112268,
+      "cgk": 81.09210996519596,
+      "bias": -0.21938782232822973,
+      "s": 0.06075647468052269
+    }
+  },
+  "linearity": {
+    "slope": 0.0029390626361257754,
+    "slope_p": 2.0559356847081781e-22,
+    "intercept": 0.4605795360545631,
+    "intercept_p": 4.313234785097127e-29,
+    "max_abs_bias": 0.9757565595939355,
+    "acceptable": false
+  },
+  "grr": {
+    "manual": {
+      "pct_tolerance": 74.01692133699214,
+      "pct_study_var": 81.48274746924959,
+      "ndc": 1,
+      "verdict": "unacceptable",
+      "sd_repeat": 11.32119337532887,
+      "sd_operator": 14.63684121732947,
+      "sd_interaction": 0.0,
+      "sd_part": 13.16471036922525
+    },
+    "actuator": {
+      "pct_tolerance": 2.557681496062578,
+      "pct_study_var": 3.90852174344592,
+      "ndc": 36,
+      "verdict": "acceptable",
+      "sd_repeat": 0.6382910423627189,
+      "sd_operator": 0.037986312611524846,
+      "sd_interaction": 0.0,
+      "sd_part": 16.34714663666291
+    }
+  },
+  "force_sweep": [
+    [
+      0.005,
+      0.8428003461069684,
+      1.0111203916165772
+    ],
+    [
+      0.01,
+      1.5313837568408597,
+      1.8479497323193645
+    ],
+    [
+      0.02,
+      2.6844047127813497,
+      3.912865567380774
+    ],
+    [
+      0.05,
+      7.815128085043741,
+      9.416149787073355
+    ],
+    [
+      0.1,
+      14.877015967178412,
+      21.551090625756984
+    ],
+    [
+      0.2,
+      30.189934179000584,
+      43.61277931052811
+    ],
+    [
+      0.3,
+      null,
+      null
+    ]
+  ],
+  "max_force_sd_for_10pct": 0.05,
+  "risks": [
+    {
+      "mode": "manual",
+      "guard_band_ohm": 0.0,
+      "bad_fraction": 0.00141,
+      "pfa": 0.0010625,
+      "pfr": 0.00247,
+      "miss_rate": 0.7535460992907801,
+      "false_alarm_rate": 0.0024734876175407324,
+      "effectiveness": 0.9964675,
+      "lot": "nominal lot"
+    },
+    {
+      "mode": "manual",
+      "guard_band_ohm": 3.6014929154093958,
+      "bad_fraction": 0.0013375,
+      "pfa": 0.00096,
+      "pfr": 0.003185,
+      "miss_rate": 0.7177570093457943,
+      "false_alarm_rate": 0.0031892656427972414,
+      "effectiveness": 0.995855,
+      "lot": "nominal lot"
+    },
+    {
+      "mode": "actuator",
+      "guard_band_ohm": 0.0,
+      "bad_fraction": 0.001335,
+      "pfa": 6.5e-05,
+      "pfr": 0.0001,
+      "miss_rate": 0.04868913857677903,
+      "false_alarm_rate": 0.00010013367846074509,
+      "effectiveness": 0.999835,
+      "lot": "nominal lot"
+    },
+    {
+      "mode": "actuator",
+      "guard_band_ohm": 3.6014929154093958,
+      "bad_fraction": 0.0014075,
+      "pfa": 5e-06,
+      "pfr": 0.00051,
+      "miss_rate": 0.003552397868561279,
+      "false_alarm_rate": 0.0005107188367627436,
+      "effectiveness": 0.999485,
+      "lot": "nominal lot"
+    },
+    {
+      "mode": "manual",
+      "guard_band_ohm": 0.0,
+      "bad_fraction": 0.058385,
+      "pfa": 0.0411725,
+      "pfr": 0.022335,
+      "miss_rate": 0.7051896891324827,
+      "false_alarm_rate": 0.023719885515842462,
+      "effectiveness": 0.9364925,
+      "lot": "drifted lot"
+    },
+    {
+      "mode": "manual",
+      "guard_band_ohm": 3.6014929154093958,
+      "bad_fraction": 0.0583375,
+      "pfa": 0.0400175,
+      "pfr": 0.02691,
+      "miss_rate": 0.6859652881937004,
+      "false_alarm_rate": 0.02857711759786548,
+      "effectiveness": 0.9330725,
+      "lot": "drifted lot"
+    },
+    {
+      "mode": "actuator",
+      "guard_band_ohm": 0.0,
+      "bad_fraction": 0.058885,
+      "pfa": 0.0022125,
+      "pfr": 0.00249,
+      "miss_rate": 0.037573235968413006,
+      "false_alarm_rate": 0.002645797803669052,
+      "effectiveness": 0.9952975,
+      "lot": "drifted lot"
+    },
+    {
+      "mode": "actuator",
+      "guard_band_ohm": 3.6014929154093958,
+      "bad_fraction": 0.058075,
+      "pfa": 5.25e-05,
+      "pfr": 0.012765,
+      "miss_rate": 0.0009040034438226431,
+      "false_alarm_rate": 0.013552034397643124,
+      "effectiveness": 0.9871825,
+      "lot": "drifted lot"
+    }
+  ],
+  "spc": {
+    "first_alarm_day": 46,
+    "force_at_alarm_n": 0.9506,
+    "drift_start_day": 40,
+    "false_alarms_before_drift": []
+  },
+  "spc_robustness": {
+    "seeds": 200,
+    "drift_per_day": -0.005,
+    "first_alarm_p5": 42.0,
+    "first_alarm_median": 45.0,
+    "first_alarm_p95": 48.0,
+    "runs_with_false_alarm_pct": 13.0,
+    "runs_without_alarm_pct": 0.0
+  }
+}
